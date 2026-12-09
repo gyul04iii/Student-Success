@@ -954,9 +954,9 @@ body.cursor-click .cursor {
   width: 100%;
   height: 100%;
   background: linear-gradient(135deg,
-    hsl(var(--hue, 220), 70%, 20%) 0%,
-    hsl(var(--hue, 220), 80%, 40%) 50%,
-    hsl(var(--hue, 220), 60%, 55%) 100%
+    var(--crimson-900) 0%,
+    var(--crimson-600) 50%,
+    var(--crimson-500) 100%
   );
   transition: transform .5s ease;
 }
