@@ -1438,3 +1438,19 @@ a.contact__detail-value:hover { color: var(--crimson-600); }
   .mobile-menu { display: flex; }
   .nav__hamburger { display: flex; }
 }
+
+.achievements {
+  margin-top: 1.5rem;
+}
+
+.achievements__list {
+  list-style: none;
+  display: grid;
+  gap: 1rem;
+}
+
+.achievements__list li {
+  display: grid;
+  justify-items: start;
+  gap: 4px;
+}
