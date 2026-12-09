@@ -1394,6 +1394,15 @@ a.contact__detail-value:hover { color: var(--crimson-600); }
   margin-top: 1.5rem;
 }
 
+.kuchive__service {
+  margin-top: 2.5rem;
+}
+
+.kuchive__service h3 {
+  margin-bottom: 1rem;
+  color: var(--gray-900);
+}
+
 .kuchive__list {
   list-style: none;
   display: grid;

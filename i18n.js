@@ -262,6 +262,10 @@ const I18N = {
     wasedaUniversity: "Waseda University",
     wasedaDescription: "At the School of Political Science and Economics (SPSE), I focused on international relations. I took part in 早稲田政治祭, Waseda World Lounge Supporter, Murakami Haruki Book Night.",
     wasedaField: "International Relations",
+    communityServiceTitle: "Community Service Programmes",
+    communityServiceCareer: "Fall 2025 Career Day: Exploring Dreams with the University (Completed)",
+    communityServicePlogging: "Tis Macau International School Visit to Korea: Plogging (Completed)",
+    communityServiceSustainability: "Sustainability PM",
   },
 
   /* ==========================================================
@@ -518,6 +522,10 @@ const I18N = {
     wasedaUniversity: "와세다대학교",
     wasedaDescription: "정치경제학부(School of Political Science and Economics, SPSE) 소속 교환학생으로 국제관계학을 중심으로 공부했습니다. 早稲田政治祭, Waseda World Lounge Supporter, Murakami Haruki Book Night 등에 참여했습니다.",
     wasedaField: "국제관계학",
+    communityServiceTitle: "사회공헌 프로그램",
+    communityServiceCareer: "2025학년도 2학기 진로의 날: 대학과 함께하는 꿈 찾기 (수료)",
+    communityServicePlogging: "Tis Macau 국제학교 방한 플로깅 (수료)",
+    communityServiceSustainability: "지속가능성 PM",
   },
 
   /* ==========================================================
@@ -774,6 +782,10 @@ const I18N = {
     wasedaUniversity: "早稲田大学",
     wasedaDescription: "政治経済学部（School of Political Science and Economics、SPSE）の交換留学生として、国際関係学を中心に学びました。早稲田政治祭、Waseda World Lounge Supporter、Murakami Haruki Book Nightなどに参加しました。",
     wasedaField: "国際関係学",
+    communityServiceTitle: "社会貢献プログラム",
+    communityServiceCareer: "2025年度後期 進路の日：大学とともに夢を見つける（修了）",
+    communityServicePlogging: "Tis Macauインターナショナルスクールの韓国訪問：プロギング（修了）",
+    communityServiceSustainability: "サステナビリティPM",
   },
 
 };
