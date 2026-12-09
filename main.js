@@ -16,7 +16,6 @@
     'sections/kuchive.html',
     'sections/experience.html',
     'sections/skills.html',
-    'sections/reflection.html',
     'sections/contact.html',
     'sections/footer.html',
   ];
