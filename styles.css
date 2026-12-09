@@ -1410,7 +1410,21 @@ a.contact__detail-value:hover { color: var(--crimson-600); }
   background: var(--white);
 }
 
-@media (769px <= width <= 960px) {
+.academic__summary {
+  margin: 1rem auto 0;
+  max-width: 680px;
+}
+
+.activities__timeline {
+  margin-top: 3rem;
+}
+
+@media (min-width: 1241px) {
+  .nav__container { max-width: 1280px; gap: 20px; }
+  .nav__link { padding-inline: 8px; white-space: nowrap; }
+}
+
+@media (769px <= width <= 1240px) {
   .nav__links, .lang-switcher:not(.lang-switcher--mobile) { display: none; }
   .mobile-menu { display: flex; }
   .nav__hamburger { display: flex; }
