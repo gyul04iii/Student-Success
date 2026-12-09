@@ -1527,3 +1527,32 @@ a.contact__detail-value:hover { color: var(--crimson-600); }
   justify-items: start;
   gap: 4px;
 }
+
+.competency-evidence {
+  margin: 0 0 1.5rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.competency-evidence h3 {
+  color: var(--gray-900);
+}
+
+.competency-evidence figcaption p {
+  color: var(--gray-600);
+  font-size: .875rem;
+}
+
+.competency-evidence img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1rem 0;
+}
+
+.kuchive__evidence {
+  margin-bottom: 1rem;
+}
