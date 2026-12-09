@@ -13,12 +13,12 @@ const I18N = {
      ========================================================== */
   en: {
     /* ── page / meta ── */
-    pageTitle: "Park Gyuri — Portfolio",
+    pageTitle: "Park Gyuri — Student Success Portfolio",
     htmlLang:  "en",
 
     /* ── nav ── */
-    navAbout:      "About",
-    navSkills:     "Skills",
+    navAbout: "Growth Story",
+    navSkills: "Academics",
     navExperience: "Experience",
     navActivities: "Activities",
     navContact:    "Contact",
@@ -27,30 +27,24 @@ const I18N = {
     menuClose:     "Close menu",
 
     /* ── hero ── */
-    heroBadge:        "National Excellence Scholarship · GPA 4.32/4.5",
-    heroSub:          "Hello, I'm",
+    heroBadge: "Korea University Student Success Portfolio",
+    heroSub: "A record of growth through experience",
     heroName:         "Park Gyuri",
-    heroDesc:         "Studying Japanese Language & Literature at Korea University. Trilingual communicator (KO · JA · EN) with hands-on experience in international forums, diplomacy, and global business.",
-    heroBtnPrimary:   "View Experience",
-    heroBtnSecondary: "Contact Me",
+    heroDesc: "I study Japanese Language and Literature at Korea University. This portfolio traces my growth through exchange study, student leadership, international forums, and diplomacy.",
+    heroBtnPrimary: "Read My Growth Story",
+    heroBtnSecondary: "View KUchive Records",
     heroStatGpa:      "GPA / 4.5",
     heroStatProjects: "Projects",
     heroStatLangs:    "Languages",
     heroStatOrg:      "Members Managed",
     heroScroll:       "Scroll Down",
-    typedPhrases:     [
-      "Trilingual Communicator",
-      "Global Business Professional",
-      "International Affairs",
-      "Japanese N1 · English 900",
-      "Project Manager",
-    ],
+    typedPhrases: ["From language study to international exchange", "Exchange study · Student council · International forums"],
 
     /* ── about ── */
-    aboutTag:           "About Me",
-    aboutTitle:         "Navigating the Global Stage as a",
-    aboutTitleEm:       "Trilingual",
-    aboutLead:          "An international business communicator who maintains a GPA of 4.32/4.5 while managing 20+ projects simultaneously.",
+    aboutTag: "Growth Story",
+    aboutTitle: "From language study to",
+    aboutTitleEm: "international exchange",
+    aboutLead: "My Japanese Language and Literature studies continued at the National University of Singapore, where I completed coursework in English. As student council president, I handled budgeting and operations for an alumni event. International forums and work with the Embassy of Japan gave me experience in multilingual support and professional protocol.",
     aboutText:          "As Student Body President, I led a 350-member organisation covering budgeting to operations. I supported government-hosted international forums under MCST and MOFA, gaining hands-on experience with formal business protocol. I completed coursework in English at NUS, and am scheduled for an exchange at Waseda University in September 2026. As a trilingual (JLPT N1 · TOEIC 900), I can contribute immediately in Korean, Japanese, and English environments.",
     aboutLabelAffil:    "Affiliation",
     aboutValueAffil:    "Korea Univ. — Japanese Language & Lit.",
@@ -67,8 +61,8 @@ const I18N = {
 
     /* ── skills ── */
     skillsTag:       "Competencies",
-    skillsTitle:     "Core",
-    skillsTitleEm:   "Competencies",
+    skillsTitle: "Academics &",
+    skillsTitleEm: "Core Competencies",
     skillsCat1:      "Languages",
     skillsCat2:      "Leadership & Org.",
     skillsCat3:      "Business & Research",
@@ -102,8 +96,8 @@ const I18N = {
 
     /* ── experience ── */
     expTag:      "Career",
-    expTitle:    "Key",
-    expTitleEm:  "Experience",
+    expTitle: "Campus and Professional",
+    expTitleEm: "Experience",
     exp1Role:    "13th Student Body President",
     exp1Company: "Dept. of Japanese Language & Literature, Korea Univ.",
     exp1Period:  "2024. 12 — 2025. 11",
@@ -255,6 +249,18 @@ const I18N = {
     /* ── footer ── */
     footerCopy:    "© 2026 Park Gyuri. All rights reserved.",
     footerTagline: "Korea Univ. · JLPT N1 · TOEIC 900",
+    navKuchive: "KUchive Records",
+    navReflection: "Reflection",
+    activityMore: "Explore More Activities",
+    recordIntro: "These programs appear in the supplied KUchive screens. Approved and Applied reflect the displayed status. Completion is recorded separately. Entries with no visible status are left unlabeled.",
+    statusApproved: "Approved",
+    statusApplied: "Applied",
+    reflectionTitle: "Reflection and Next Steps",
+    reflectionText: "In the student council I prepared a budget and wrote an operations manual. At international forums I summarized materials and provided multilingual support on site. These roles combined language skills with the practical work of preparing and running events.",
+    reflectionPlan: "A proposed next step is to create multilingual guidance for an international exchange program and improve it using feedback from participants and organizers.",
+    academicLink: "Explore Academics",
+    experienceLink: "Explore Experience",
+    navBrand: "Student Success",
   },
 
   /* ==========================================================
@@ -262,13 +268,13 @@ const I18N = {
      ========================================================== */
   ko: {
     /* ── page / meta ── */
-    pageTitle: "박규리 — Portfolio",
+    pageTitle: "박규리 — Student Success Portfolio",
     htmlLang:  "ko",
 
     /* ── nav ── */
-    navAbout:      "About",
-    navSkills:     "Skills",
-    navExperience: "Experience",
+    navAbout: "성장 이야기",
+    navSkills: "학업·전공",
+    navExperience: "활동·실무",
     navActivities: "Activities",
     navContact:    "Contact",
     navCta:        "연락하기",
@@ -276,30 +282,24 @@ const I18N = {
     menuClose:     "메뉴 닫기",
 
     /* ── hero ── */
-    heroBadge:        "국가우수장학생 인문100년장학금 선발 · GPA 4.32/4.5",
-    heroSub:          "안녕하세요, 저는",
+    heroBadge: "고려대학교 Student Success Portfolio",
+    heroSub: "나의 경험을 모아, 성장을 기록하다",
     heroName:         "박 규 리",
-    heroDesc:         "고려대학교 일어일문학과에 재학 중입니다. 국제 포럼 기획·운영과 외교·공공 분야 실무를 거치며, 한·일·영 트라이링구얼 커뮤니케이터로서 글로벌 비즈니스 현장을 경험해왔습니다.",
-    heroBtnPrimary:   "경력 보기",
-    heroBtnSecondary: "연락하기",
+    heroDesc: "고려대학교 일어일문학과에서 시작해 교환학생, 학생회 운영, 국제 포럼과 외교 현장으로 경험을 넓혀 온 과정을 기록했습니다.",
+    heroBtnPrimary: "성장 이야기 보기",
+    heroBtnSecondary: "쿠카이브 활동 데이터",
     heroStatGpa:      "GPA / 4.5",
     heroStatProjects: "프로젝트",
     heroStatLangs:    "언어",
     heroStatOrg:      "조직 관리 인원",
     heroScroll:       "스크롤 다운",
-    typedPhrases:     [
-      "트라이링구얼 커뮤니케이터",
-      "글로벌 비즈니스 전문가",
-      "국제 관계",
-      "JLPT N1 · TOEIC 900",
-      "프로젝트 매니저",
-    ],
+    typedPhrases: ["전공에서 국제교류 현장으로", "교환학생 · 학생회 · 국제 포럼"],
 
     /* ── about ── */
-    aboutTag:           "About Me",
-    aboutTitle:         "글로벌 현장을 누비는",
-    aboutTitleEm:       "트라이링구얼",
-    aboutLead:          "전공 GPA 4.32/4.5를 유지하면서 20여 개의 프로젝트를 병행하는 성실함과 실행력을 갖춘 국제 비즈니스 커뮤니케이터입니다.",
+    aboutTag: "성장 이야기",
+    aboutTitle: "전공에서 시작해",
+    aboutTitleEm: "국제교류 현장으로",
+    aboutLead: "일어일문학 전공을 바탕으로 싱가포르 국립대학교(NUS)에서 영어로 전공 과목을 이수했습니다. 교내에서는 학생회장으로 동문 행사 예산과 운영을 맡았고, 교외에서는 국제 포럼과 주한일본대사관 활동을 통해 다국어 현장 대응과 업무 절차를 경험했습니다.",
     aboutText:          "학생회장으로서 350명 규모 조직을 운영하고, 문화체육관광부·외교부 주관 국제 포럼을 기획·지원하며 공적 비즈니스 프로토콜 경험을 쌓았습니다. NUS 교환학생을 통해 영어 기반 전공 수학을 마쳤으며, 2026년 9월에는 와세다대학교 파견이 예정되어 있습니다. JLPT N1·TOEIC 900의 트라이링구얼로 한·일·영 현장에서 즉각적으로 기여할 수 있습니다.",
     aboutLabelAffil:    "소속",
     aboutValueAffil:    "고려대학교 일어일문학과",
@@ -316,8 +316,8 @@ const I18N = {
 
     /* ── skills ── */
     skillsTag:       "Competencies",
-    skillsTitle:     "핵심",
-    skillsTitleEm:   "역량",
+    skillsTitle: "학업과",
+    skillsTitleEm: "전공 역량",
     skillsCat1:      "언어",
     skillsCat2:      "리더십 & 조직",
     skillsCat3:      "비즈니스 & 리서치",
@@ -351,8 +351,8 @@ const I18N = {
 
     /* ── experience ── */
     expTag:      "Career",
-    expTitle:    "주요",
-    expTitleEm:  "경력",
+    expTitle: "대학 생활 속",
+    expTitleEm: "활동·실무",
     exp1Role:    "제13대 학생회장",
     exp1Company: "고려대학교 일어일문학과",
     exp1Period:  "2024. 12 — 2025. 11",
@@ -504,6 +504,18 @@ const I18N = {
     /* ── footer ── */
     footerCopy:    "© 2026 박규리 (Park Gyuri). All rights reserved.",
     footerTagline: "고려대학교 일어일문학과 · JLPT N1 · TOEIC 900",
+    navKuchive: "쿠카이브 활동 데이터",
+    navReflection: "성찰·향후 계획",
+    activityMore: "교내외 활동 더 보기",
+    recordIntro: "제공된 쿠카이브 화면에 표시된 프로그램입니다. 승인과 신청은 화면에 나온 상태이며 이수 여부는 별도입니다. 상태가 보이지 않는 항목에는 표시를 붙이지 않았습니다.",
+    statusApproved: "승인",
+    statusApplied: "신청",
+    reflectionTitle: "성찰·향후 계획",
+    reflectionText: "학생회에서는 예산을 짜고 운영 매뉴얼을 작성했습니다. 국제 포럼에서는 자료를 요약하고 현장에서 여러 언어로 대응했습니다. 두 경험에서 언어 능력과 함께 행사 준비와 현장 운영을 경험했습니다.",
+    reflectionPlan: "다음 성장 방향으로는 국제교류 프로그램에서 다국어 안내 자료를 직접 만들어 보고, 참가자와 운영진의 피드백을 반영해 개선하는 과제를 제안합니다.",
+    academicLink: "학업·전공 살펴보기",
+    experienceLink: "주요 활동·실무 살펴보기",
+    navBrand: "Student Success",
   },
 
   /* ==========================================================
@@ -511,13 +523,13 @@ const I18N = {
      ========================================================== */
   ja: {
     /* ── page / meta ── */
-    pageTitle: "パク・ギュリ — Portfolio",
+    pageTitle: "パク・ギュリ — Student Success Portfolio",
     htmlLang:  "ja",
 
     /* ── nav ── */
-    navAbout:      "About",
-    navSkills:     "Skills",
-    navExperience: "Experience",
+    navAbout: "成長の記録",
+    navSkills: "学業・専攻",
+    navExperience: "活動・実務",
     navActivities: "Activities",
     navContact:    "Contact",
     navCta:        "お問い合わせ",
@@ -525,30 +537,24 @@ const I18N = {
     menuClose:     "メニューを閉じる",
 
     /* ── hero ── */
-    heroBadge:        "国家優秀奨学生 人文100年奨学金採択 · GPA 4.32/4.5",
-    heroSub:          "はじめまして、",
+    heroBadge: "高麗大学校 Student Success Portfolio",
+    heroSub: "経験を集め、成長を記録する",
     heroName:         "パク・ギュリ",
-    heroDesc:         "高麗大学校 日語日文学科に在学中です。国際フォーラムの企画・運営、外交・公共分野での実務を経て、韓日英トライリンガルとしてグローバルビジネスの現場を経験してきました。",
-    heroBtnPrimary:   "経歴を見る",
-    heroBtnSecondary: "お問い合わせ",
+    heroDesc: "高麗大学校の日語日文学科での学びを出発点に、交換留学、学生会、国際フォーラム、外交の現場へと経験を広げた過程をまとめました。",
+    heroBtnPrimary: "成長の記録を見る",
+    heroBtnSecondary: "KUchive活動記録を見る",
     heroStatGpa:      "GPA / 4.5",
     heroStatProjects: "プロジェクト",
     heroStatLangs:    "言語",
     heroStatOrg:      "組織管理人数",
     heroScroll:       "スクロール",
-    typedPhrases:     [
-      "トライリンガル・コミュニケーター",
-      "グローバルビジネス専門家",
-      "国際関係",
-      "JLPT N1 · TOEIC 900",
-      "プロジェクトマネージャー",
-    ],
+    typedPhrases: ["専攻の学びから国際交流の現場へ", "交換留学・学生会・国際フォーラム"],
 
     /* ── about ── */
-    aboutTag:           "About Me",
-    aboutTitle:         "グローバルな舞台で活躍する",
-    aboutTitleEm:       "トライリンガル",
-    aboutLead:          "専攻GPA 4.32/4.5を維持しながら20以上のプロジェクトを並行して取り組む、誠実さと実行力を備えた国際ビジネスコミュニケーターです。",
+    aboutTag: "成長の記録",
+    aboutTitle: "専攻の学びから",
+    aboutTitleEm: "国際交流の現場へ",
+    aboutLead: "日語日文学の学びを土台に、シンガポール国立大学では英語で専攻科目を履修しました。学生会長として同窓会行事の予算と運営を担当し、国際フォーラムや在韓日本大使館での活動を通じて多言語対応と実務の手順を経験しました。",
     aboutText:          "学生会長として350名規模の組織を運営し、文化体育観光部・外交部主管の国際フォーラムを企画・支援して公的ビジネスプロトコルの経験を積みました。NUSへの交換留学で英語による専攻科目を修了し、2026年9月には早稲田大学への派遣も予定しています。JLPT N1・TOEIC 900のトライリンガルとして、韓日英の現場で即戦力として貢献できます。",
     aboutLabelAffil:    "所属",
     aboutValueAffil:    "高麗大学校 日語日文学科",
@@ -565,8 +571,8 @@ const I18N = {
 
     /* ── skills ── */
     skillsTag:       "Competencies",
-    skillsTitle:     "コア",
-    skillsTitleEm:   "コンピテンシー",
+    skillsTitle: "学業と",
+    skillsTitleEm: "専攻のスキル",
     skillsCat1:      "言語",
     skillsCat2:      "リーダーシップ & 組織",
     skillsCat3:      "ビジネス & リサーチ",
@@ -600,8 +606,8 @@ const I18N = {
 
     /* ── experience ── */
     expTag:      "Career",
-    expTitle:    "主な",
-    expTitleEm:  "経歴",
+    expTitle: "学内外での",
+    expTitleEm: "活動・実務",
     exp1Role:    "第13代学生会長",
     exp1Company: "高麗大学校 日語日文学科",
     exp1Period:  "2024. 12 — 2025. 11",
@@ -753,6 +759,18 @@ const I18N = {
     /* ── footer ── */
     footerCopy:    "© 2026 パク・ギュリ (Park Gyuri). All rights reserved.",
     footerTagline: "高麗大学校 · JLPT N1 · TOEIC 900",
+    navKuchive: "KUchive活動記録",
+    navReflection: "振り返り",
+    activityMore: "その他の活動を見る",
+    recordIntro: "提供されたKUchive画面に掲載されたプログラムです。「承認」「申請」は画面上の状態で、修了の有無は別です。状態が見えない項目には表示を付けていません。",
+    statusApproved: "承認",
+    statusApplied: "申請",
+    reflectionTitle: "振り返りと今後の計画",
+    reflectionText: "学生会では予算を立て、運営マニュアルを作成しました。国際フォーラムでは資料を要約し、多言語で当日の対応を行いました。いずれも語学力と、行事の準備や運営を組み合わせる経験でした。",
+    reflectionPlan: "次の課題案は、国際交流プログラムの多言語案内を制作し、参加者と運営スタッフの意見を基に改善することです。",
+    academicLink: "学業・専攻を見る",
+    experienceLink: "活動・実務を見る",
+    navBrand: "Student Success",
   },
 
 };

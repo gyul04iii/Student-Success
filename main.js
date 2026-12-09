@@ -14,6 +14,8 @@
     'sections/skills.html',
     'sections/experience.html',
     'sections/activities.html',
+    'sections/kuchive.html',
+    'sections/reflection.html',
     'sections/contact.html',
     'sections/footer.html',
   ];
@@ -32,7 +34,7 @@ function initAll() {
 /* ── 0. i18n Language Switcher ────────────────────────────── */
 (function initI18n() {
   const STORAGE_KEY = 'portfolio-lang';
-  let currentLang = localStorage.getItem(STORAGE_KEY) || 'en';
+  let currentLang = localStorage.getItem(STORAGE_KEY) || 'ko';
 
   // Typed effect instance reference — reset on lang change
   let typedRestart = null;
@@ -248,7 +250,7 @@ function initAll() {
   const el = document.getElementById('typedText');
   if (!el) return;
 
-  let phrases    = (typeof I18N !== 'undefined') ? I18N['en'].typedPhrases : ['Trilingual Communicator'];
+  let phrases    = (typeof I18N !== 'undefined') ? (I18N[document.documentElement.lang] || I18N.ko).typedPhrases : ['Trilingual Communicator'];
   let phraseIdx  = 0;
   let charIdx    = 0;
   let isDeleting = false;
@@ -464,7 +466,7 @@ function initAll() {
 /* ── 12. Prevent FOUC / Initialize ───────────────────────── */
 document.body.style.opacity = '1';
 
-console.log('%c박규리 (Park Gyuri) — Portfolio', 'font-size:14px; font-weight:bold; color:#2563eb;');
+console.log('%c박규리 (Park Gyuri) — Portfolio', 'font-size:14px; font-weight:bold; color:#8b0029;');
 console.log('%c🌏 고려대 일어일문학과 · JLPT N1 · TOEIC 900', 'font-size:12px; color:#64748b;');
 
 } // end initAll
