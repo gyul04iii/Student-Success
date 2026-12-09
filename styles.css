@@ -1021,6 +1021,17 @@ body.cursor-click .cursor {
 }
 
 .project-card__content { padding: 24px; }
+.project-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  margin-bottom: .75rem;
+  color: var(--crimson-700);
+  font-size: .875rem;
+  font-weight: 600;
+}
+
 .project-card__category {
   font-size: .75rem;
   font-weight: 700;
@@ -1459,10 +1470,6 @@ a.contact__detail-value:hover { color: var(--crimson-600); }
 
 .education__table time {
   white-space: nowrap;
-}
-
-.activities__timeline {
-  margin-top: 3rem;
 }
 
 @media (min-width: 1241px) {
