@@ -259,6 +259,9 @@ const I18N = {
     navAcademics: "Academics",
     academicsTitle: "Academic and Major-Related Experience",
     academicsSummary: "I study Japanese language and literature at Korea University and have broadened my academic experience through exchange study and a Japanese language programme.",
+    wasedaUniversity: "Waseda University",
+    wasedaDescription: "At the School of Political Science and Economics (SPSE), I focused on international relations. I took part in 早稲田政治祭, Waseda World Lounge Supporter, Murakami Haruki Book Night.",
+    wasedaField: "International Relations",
   },
 
   /* ==========================================================
@@ -512,6 +515,9 @@ const I18N = {
     navAcademics: "학업·전공",
     academicsTitle: "학업 및 전공 관련 경험",
     academicsSummary: "고려대학교 일어일문학과에서 일본어와 일본문학을 공부하고, 교환학생과 일본어 프로그램을 통해 전공 경험을 넓혔습니다.",
+    wasedaUniversity: "와세다대학교",
+    wasedaDescription: "정치경제학부(School of Political Science and Economics, SPSE) 소속 교환학생으로 국제관계학을 중심으로 공부했습니다. 早稲田政治祭, Waseda World Lounge Supporter, Murakami Haruki Book Night 등에 참여했습니다.",
+    wasedaField: "국제관계학",
   },
 
   /* ==========================================================
@@ -765,6 +771,9 @@ const I18N = {
     navAcademics: "学業・専攻",
     academicsTitle: "学業と専攻に関する経験",
     academicsSummary: "高麗大学校で日本語と日本文学を学び、交換留学や日本語プログラムを通じて専攻の学びを広げました。",
+    wasedaUniversity: "早稲田大学",
+    wasedaDescription: "政治経済学部（School of Political Science and Economics、SPSE）の交換留学生として、国際関係学を中心に学びました。早稲田政治祭、Waseda World Lounge Supporter、Murakami Haruki Book Nightなどに参加しました。",
+    wasedaField: "国際関係学",
   },
 
 };
