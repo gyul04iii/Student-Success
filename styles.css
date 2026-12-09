@@ -1394,11 +1394,6 @@ a.contact__detail-value:hover { color: var(--crimson-600); }
   margin-top: 1.5rem;
 }
 
-.kuchive__intro {
-  max-width: 650px;
-  margin: 1rem auto 0;
-}
-
 .kuchive__list {
   list-style: none;
   display: grid;
@@ -1409,21 +1404,10 @@ a.contact__detail-value:hover { color: var(--crimson-600); }
 .kuchive__item {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
   padding: 14px 16px;
   border: 1px solid var(--crimson-100);
   border-radius: var(--radius-md);
   background: var(--white);
-}
-
-.kuchive__status {
-  flex-shrink: 0;
-  padding: 3px 8px;
-  border-radius: var(--radius-sm);
-  color: var(--crimson-700);
-  background: var(--crimson-50);
-  font-size: .78rem;
 }
 
 @media (769px <= width <= 960px) {
