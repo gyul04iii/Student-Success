@@ -1424,6 +1424,43 @@ a.contact__detail-value:hover { color: var(--crimson-600); }
   max-width: 680px;
 }
 
+.education__table-wrap {
+  overflow-x: auto;
+  margin-bottom: 2rem;
+  background: var(--white);
+  border: 1px solid var(--crimson-200);
+  border-radius: var(--radius-lg);
+}
+
+.education__table {
+  width: 100%;
+  min-width: 32rem;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.education__table caption {
+  padding: .75rem 1rem;
+  background: var(--crimson-600);
+  color: var(--white);
+  font-weight: 700;
+}
+
+.education__table th,
+.education__table td {
+  padding: .75rem 1rem;
+  border-bottom: 1px solid var(--crimson-100);
+}
+
+.education__table thead {
+  background: var(--crimson-50);
+  color: var(--crimson-900);
+}
+
+.education__table time {
+  white-space: nowrap;
+}
+
 .activities__timeline {
   margin-top: 3rem;
 }
